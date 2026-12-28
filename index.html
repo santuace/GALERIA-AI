@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="estilos_finales_definitivo.css?v=7" />
-  <link rel="stylesheet" href="midmut-v2.css?v=2" />
+  <link rel="stylesheet" href="midmut-v2.css?v=3" />
 </head>
 <body>
 
@@ -85,14 +85,10 @@
           <p>Un juego de misterio conversacional. Recorrés salas, interrogás a los personajes escribiendo lo que quieras y, cuando tenés la teoría, acusás al culpable.</p>
           <ul class="b-tags"><li>Narrativa interactiva</li><li>Personajes con IA</li><li>Hecho con Astra</li></ul>
         </div>
-        <div class="b-art game" aria-hidden="true">
-          <div class="g-rooms"><span class="on">Salón</span><span>Bar</span><span>Recepción</span><span>Despacho</span></div>
-          <div class="g-chat">
-            <p class="npc">¿Dónde estaba usted a las once?</p>
-            <p class="you">En el bar. Pregúntele al barman.</p>
-            <p class="npc">El barman dice otra cosa…</p>
-          </div>
-          <div class="g-input">Escribí tu pregunta<span>Acusar</span></div>
+        <div class="b-art shots game-shots">
+          <img class="s-main" src="builds/miramar-salon.webp" alt="Pantalla del juego: el salón del hotel con todos los personajes" loading="lazy" width="1440" height="813">
+          <img class="s-side" src="builds/miramar-jardin.webp" alt="Pantalla del juego: interrogatorio en el jardín de invierno" loading="lazy" width="1440" height="813">
+          <img class="s-phone" src="builds/miramar-celular.webp" alt="El juego en el celular" loading="lazy" width="500" height="900">
         </div>
       </article></div>
       <div class="slot-wrap"><article class="b-card light" style="--i:1">
@@ -102,15 +98,9 @@
           <p>Reemplazó la libretita de papel en los locales sin autoservicio. El cliente escanea un QR en la entrada, carga los códigos de las muestras que le gustan y con un botón manda la orden a la caja.</p>
           <ul class="b-tags"><li>Web app con QR</li><li>Del papel a la caja en un toque</li></ul>
         </div>
-        <div class="b-art phone" aria-hidden="true">
-          <div class="ph">
-            <p class="ph-t">Tu lista</p>
-            <div class="ph-row"><b>Código 1042</b><i>2</i></div>
-            <div class="ph-row"><b>Código 2317</b><i>1</i></div>
-            <div class="ph-row"><b>Código 0889</b><i>4</i></div>
-            <div class="ph-add">+ Agregar código</div>
-            <div class="ph-go">Enviar a caja</div>
-          </div>
+        <div class="b-art shots phones">
+          <figure class="dev"><img src="builds/tablita-sucursal.webp" alt="La app: elegir en qué sucursal estás" loading="lazy" width="448" height="900"></figure>
+          <figure class="dev up"><img src="builds/tablita-codigo.webp" alt="La app: buscar un producto por su código y añadirlo" loading="lazy" width="428" height="900"></figure>
         </div>
       </article></div>
       <div class="slot-wrap"><article class="b-card" style="--i:2">
@@ -126,25 +116,24 @@
             <li><b>Reportes</b> semanales que se arman solos.</li>
           </ul>
         </div>
-        <div class="b-art flow" aria-hidden="true">
-          <div class="f-node">Foto de producto</div><i></i>
-          <div class="f-node hot">IA mejora y recorta</div><i></i>
-          <div class="f-split"><div class="f-node">Web</div><div class="f-node">Marketplace</div><div class="f-node">Redes</div></div>
+        <div class="b-art shots lia">
+          <figure class="dev wide"><img src="builds/lia-chat.webp" alt="LIA, la asistente virtual, en la web" loading="lazy" width="560" height="1270"></figure>
+          <div class="flow mini" aria-hidden="true">
+            <div class="f-node">Foto de producto</div><i></i><div class="f-node hot">IA mejora y recorta</div><i></i>
+            <div class="f-split"><div class="f-node">Web</div><div class="f-node">Marketplace</div><div class="f-node">Redes</div></div>
+          </div>
         </div>
       </article></div>
       <div class="slot-wrap"><article class="b-card light" style="--i:3">
         <div class="b-txt">
           <p class="b-kind">Experimentos</p>
-          <h3>Mi cara en 3D y esta misma web</h3>
-          <p>Un avatar 3D hecho a partir de fotos, animado con los gestos de un video mío. Y midmut.com, con su panel propio para subir piezas, ordenar series y publicar sin tocar código.</p>
+          <h3>Gestos en 3D y esta misma web</h3>
+          <p>Un modelo 3D que copia mis gestos de un video, cuadro por cuadro, y los pasa a un avatar. Y midmut.com, con su panel propio para subir piezas, ordenar series y publicar sin tocar código.</p>
           <ul class="b-tags"><li>3D generado</li><li>Captura de gestos</li><li>Panel a medida</li></ul>
         </div>
-        <div class="b-art head" aria-hidden="true">
-          <svg viewBox="0 0 200 220"><g fill="none" stroke="currentColor" stroke-width="1.2">
-            <ellipse cx="100" cy="100" rx="62" ry="80"/><ellipse cx="100" cy="100" rx="40" ry="80"/><ellipse cx="100" cy="100" rx="16" ry="80"/>
-            <ellipse cx="100" cy="100" rx="62" ry="54"/><ellipse cx="100" cy="100" rx="62" ry="26"/><path d="M38 100h124"/>
-            <circle cx="78" cy="92" r="6"/><circle cx="122" cy="92" r="6"/><path d="M84 138q16 10 32 0"/></g>
-            <g fill="var(--hot)"><circle cx="78" cy="92" r="2.5"/><circle cx="122" cy="92" r="2.5"/><circle cx="100" cy="116" r="2.5"/><circle cx="84" cy="138" r="2.5"/><circle cx="116" cy="138" r="2.5"/></g></svg>
+        <div class="b-art shots exp">
+          <video class="v-main" src="builds/gnm-gestos.mp4" poster="builds/gnm-gestos.webp" muted loop playsinline autoplay preload="metadata" aria-label="Video: mis gestos a la izquierda y el modelo 3D que los copia a la derecha"></video>
+          <img class="s-web" src="builds/midmut-inicio.webp" alt="El inicio de midmut.com" loading="lazy" width="1200" height="750">
         </div>
       </article></div>
     </div>
