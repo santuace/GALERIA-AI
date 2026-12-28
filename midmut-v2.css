@@ -218,3 +218,14 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
  .lia .flow.mini{display:none}
  .dev.wide{width:62%}
 }
+/* builds v4: videos 16:9 y capturas reales */
+.vid169{display:flex;align-items:center;min-height:0}
+.vid169 video{position:relative;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.cart,.trio{position:relative;aspect-ratio:16/12;min-height:0}
+.cart .c-main{position:absolute;left:0;top:0;width:80%;height:auto}
+.cart .c-side{position:absolute;right:0;bottom:4%;width:62%;height:auto;border:1px solid rgba(0,0,0,.06)}
+.trio img{position:absolute;height:auto}
+.trio .t1{left:0;top:0;width:72%}
+.trio .t2{right:0;top:30%;width:62%}
+.trio .t3{left:6%;bottom:0;width:44%}
+@media (max-width:820px){.cart,.trio{aspect-ratio:16/13}}

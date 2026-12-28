@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="estilos_finales_definitivo.css?v=7" />
-  <link rel="stylesheet" href="midmut-v2.css?v=3" />
+  <link rel="stylesheet" href="midmut-v2.css?v=4" />
 </head>
 <body>
 
@@ -81,26 +81,24 @@
       <div class="slot-wrap"><article class="b-card" style="--i:0">
         <div class="b-txt">
           <p class="b-kind">Juego · en desarrollo</p>
-          <h3>Muerte en el Miramar</h3>
+          <h3>Muerte en el Alcázar</h3>
           <p>Un juego de misterio conversacional. Recorrés salas, interrogás a los personajes escribiendo lo que quieras y, cuando tenés la teoría, acusás al culpable.</p>
           <ul class="b-tags"><li>Narrativa interactiva</li><li>Personajes con IA</li><li>Hecho con Astra</li></ul>
         </div>
-        <div class="b-art shots game-shots">
-          <img class="s-main" src="builds/miramar-salon.webp" alt="Pantalla del juego: el salón del hotel con todos los personajes" loading="lazy" width="1440" height="813">
-          <img class="s-side" src="builds/miramar-jardin.webp" alt="Pantalla del juego: interrogatorio en el jardín de invierno" loading="lazy" width="1440" height="813">
-          <img class="s-phone" src="builds/miramar-celular.webp" alt="El juego en el celular" loading="lazy" width="500" height="900">
+        <div class="b-art shots vid169">
+          <video src="builds/alcazar-demo.mp4" poster="builds/alcazar-demo.webp" muted loop playsinline autoplay preload="metadata" aria-label="Demo del juego Muerte en el Alcázar: prólogo, interrogatorio, mapa del hotel y libreta del inspector"></video>
         </div>
       </article></div>
       <div class="slot-wrap"><article class="b-card light" style="--i:1">
         <div class="b-txt">
-          <p class="b-kind">App para locales · retail</p>
-          <h3>Tablita digital</h3>
-          <p>Reemplazó la libretita de papel en los locales sin autoservicio. El cliente escanea un QR en la entrada, carga los códigos de las muestras que le gustan y con un botón manda la orden a la caja.</p>
-          <ul class="b-tags"><li>Web app con QR</li><li>Del papel a la caja en un toque</li></ul>
+          <p class="b-kind">Herramienta interna · retail</p>
+          <h3>Carteles automáticos</h3>
+          <p>Pegás el link de un producto de la web y el sistema arma el cartel para imprimir con la marca: nombre, código, foto y precio, en seis formatos A4.</p>
+          <ul class="b-tags"><li>Del link al cartel</li><li>PNG y PDF para imprimir</li></ul>
         </div>
-        <div class="b-art shots phones">
-          <figure class="dev"><img src="builds/tablita-sucursal.webp" alt="La app: elegir en qué sucursal estás" loading="lazy" width="448" height="900"></figure>
-          <figure class="dev up"><img src="builds/tablita-codigo.webp" alt="La app: buscar un producto por su código y añadirlo" loading="lazy" width="428" height="900"></figure>
+        <div class="b-art shots cart">
+          <img class="c-main" src="builds/carteles-generador.webp" alt="El generador de carteles con la vista previa de un cartel armado desde la web" loading="lazy" width="1030" height="830">
+          <img class="c-side" src="builds/carteles-formatos.webp" alt="Los seis formatos de cartel para elegir" loading="lazy" width="1208" height="446">
         </div>
       </article></div>
       <div class="slot-wrap"><article class="b-card" style="--i:2">
@@ -109,31 +107,28 @@
           <h3>Un equipo de marketing que trabaja con agentes</h3>
           <p>Herramientas que sacan el trabajo repetitivo del día a día de un retail con locales y e-commerce.</p>
           <ul class="b-list">
+            <li><b>Armador de conjuntos</b> elige productos del catálogo y crea el conjunto en Meta para los anuncios.</li>
+            <li><b>Design System</b> con la marca en colores, tipografías y componentes, para que cada pieza salga igual.</li>
+            <li><b>Posteador automático</b> que elige el tema del día, arma la selección de productos y prepara el contenido.</li>
             <li><b>Uruvision</b> mejora las fotos de producto y las sube a la web.</li>
-            <li><b>LIA</b> es la asistente virtual que atiende a los clientes.</li>
-            <li><b>Carteles</b> se generan solos para los locales.</li>
-            <li><b>Publicación</b> por bloques en el marketplace y posteo automático en redes.</li>
             <li><b>Reportes</b> semanales que se arman solos.</li>
           </ul>
         </div>
-        <div class="b-art shots lia">
-          <figure class="dev wide"><img src="builds/lia-chat.webp" alt="LIA, la asistente virtual, en la web" loading="lazy" width="560" height="1270"></figure>
-          <div class="flow mini" aria-hidden="true">
-            <div class="f-node">Foto de producto</div><i></i><div class="f-node hot">IA mejora y recorta</div><i></i>
-            <div class="f-split"><div class="f-node">Web</div><div class="f-node">Marketplace</div><div class="f-node">Redes</div></div>
-          </div>
+        <div class="b-art shots trio">
+          <img class="t1" src="builds/armador-conjuntos.webp" alt="El armador de conjuntos de catálogo para Meta" loading="lazy" width="1140" height="575">
+          <img class="t2" src="builds/design-system.webp" alt="El Design System: paleta, escala de azules, tipografía y precios" loading="lazy" width="1240" height="513">
+          <img class="t3" src="builds/posteador.webp" alt="El posteador automático: tema del día y por qué funciona la selección" loading="lazy" width="760" height="657">
         </div>
       </article></div>
       <div class="slot-wrap"><article class="b-card light" style="--i:3">
         <div class="b-txt">
-          <p class="b-kind">Experimentos</p>
-          <h3>Gestos en 3D y esta misma web</h3>
-          <p>Un modelo 3D que copia mis gestos de un video, cuadro por cuadro, y los pasa a un avatar. Y midmut.com, con su panel propio para subir piezas, ordenar series y publicar sin tocar código.</p>
-          <ul class="b-tags"><li>3D generado</li><li>Captura de gestos</li><li>Panel a medida</li></ul>
+          <p class="b-kind">Influencer digital</p>
+          <h3>Mis gestos, en LIA</h3>
+          <p>Grabo un video con el celular, un modelo 3D copia mis gestos cuadro por cuadro y después los pasa a LIA, la influencer digital de la marca.</p>
+          <ul class="b-tags"><li>Captura de gestos</li><li>3D generado</li><li>Avatar de marca</li></ul>
         </div>
-        <div class="b-art shots exp">
-          <video class="v-main" src="builds/gnm-gestos.mp4" poster="builds/gnm-gestos.webp" muted loop playsinline autoplay preload="metadata" aria-label="Video: mis gestos a la izquierda y el modelo 3D que los copia a la derecha"></video>
-          <img class="s-web" src="builds/midmut-inicio.webp" alt="El inicio de midmut.com" loading="lazy" width="1200" height="750">
+        <div class="b-art shots vid169">
+          <video src="builds/lia-gestos.mp4" poster="builds/lia-gestos.webp" muted loop playsinline autoplay preload="metadata" aria-label="Video: primero mis gestos copiados por una malla 3D azul, después los mismos gestos en LIA"></video>
         </div>
       </article></div>
     </div>
