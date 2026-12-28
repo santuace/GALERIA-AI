@@ -10,13 +10,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="estilos_finales_definitivo.css?v=7" />
-  <link rel="stylesheet" href="midmut-v2.css?v=1" />
+  <link rel="stylesheet" href="midmut-v2.css?v=2" />
 </head>
 <body>
 
   <header class="top" id="top">
     <a class="brand" href="#inicio" aria-label="MIDMUT, inicio"><i></i>MIDMUT</a>
-    <nav aria-label="Secciones"><a href="#obra">Obra</a><a href="#manifiesto">Manifiesto</a><a href="#recorrido">Recorrido</a><a href="#contacto">Contacto</a></nav>
+    <nav aria-label="Secciones"><a href="#obra">Obra</a><a href="#builds">Builds</a><a href="#manifiesto">Manifiesto</a><a href="#recorrido">Recorrido</a><a href="#contacto">Contacto</a></nav>
     <a class="pill" href="https://www.linkedin.com/in/santiagomut/" target="_blank" rel="noopener">LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
   </header>
 
@@ -24,8 +24,8 @@
     <div class="line" id="line"></div>
     <div class="copy">
       <h1 class="disp in">Todo es<br>un <em>prompt</em>.</h1>
-      <p class="in" style="animation-delay:.15s">Director creativo. Dirijo imágenes y videos con inteligencia artificial: retratos de personas que no existen y mundos que nadie pidió.</p>
-      <div class="cta in" style="animation-delay:.3s"><a class="pill" href="#obra">Ver la obra</a><a class="ghost" href="#recorrido">Recorrido</a></div>
+      <p class="in" style="animation-delay:.15s">Director creativo. Con inteligencia artificial dirijo imágenes y videos, y construyo apps, juegos y herramientas que se usan todos los días.</p>
+      <div class="cta in" style="animation-delay:.3s"><a class="pill" href="#obra">Ver la obra</a><a class="ghost" href="#builds">Lo que construyo</a></div>
     </div>
     <div class="tag in" style="animation-delay:.45s">
       <div class="count disp" aria-live="polite"><span class="win"><span class="roll" id="roll"></span></span><small id="tot"></small></div>
@@ -71,6 +71,85 @@
     <p class="empty-state" id="emptyState" hidden>No hay piezas con estos filtros.</p>
   </section>
 
+  <section class="builds" id="builds">
+    <div class="b-head">
+      <p class="lbl">Builds</p>
+      <h2 class="disp">Además de imágenes,<br>construyo <span class="slot" aria-live="polite"><span id="slotWord">apps</span></span><br>con IA.</h2>
+      <p class="b-intro">Del brief al producto funcionando. Juegos, apps para locales, automatizaciones y agentes que resuelven problemas reales de negocio.</p>
+    </div>
+    <div class="stack" id="stack">
+      <div class="slot-wrap"><article class="b-card" style="--i:0">
+        <div class="b-txt">
+          <p class="b-kind">Juego · en desarrollo</p>
+          <h3>Muerte en el Miramar</h3>
+          <p>Un juego de misterio conversacional. Recorrés salas, interrogás a los personajes escribiendo lo que quieras y, cuando tenés la teoría, acusás al culpable.</p>
+          <ul class="b-tags"><li>Narrativa interactiva</li><li>Personajes con IA</li><li>Hecho con Astra</li></ul>
+        </div>
+        <div class="b-art game" aria-hidden="true">
+          <div class="g-rooms"><span class="on">Salón</span><span>Bar</span><span>Recepción</span><span>Despacho</span></div>
+          <div class="g-chat">
+            <p class="npc">¿Dónde estaba usted a las once?</p>
+            <p class="you">En el bar. Pregúntele al barman.</p>
+            <p class="npc">El barman dice otra cosa…</p>
+          </div>
+          <div class="g-input">Escribí tu pregunta<span>Acusar</span></div>
+        </div>
+      </article></div>
+      <div class="slot-wrap"><article class="b-card light" style="--i:1">
+        <div class="b-txt">
+          <p class="b-kind">App para locales · retail</p>
+          <h3>Tablita digital</h3>
+          <p>Reemplazó la libretita de papel en los locales sin autoservicio. El cliente escanea un QR en la entrada, carga los códigos de las muestras que le gustan y con un botón manda la orden a la caja.</p>
+          <ul class="b-tags"><li>Web app con QR</li><li>Del papel a la caja en un toque</li></ul>
+        </div>
+        <div class="b-art phone" aria-hidden="true">
+          <div class="ph">
+            <p class="ph-t">Tu lista</p>
+            <div class="ph-row"><b>Código 1042</b><i>2</i></div>
+            <div class="ph-row"><b>Código 2317</b><i>1</i></div>
+            <div class="ph-row"><b>Código 0889</b><i>4</i></div>
+            <div class="ph-add">+ Agregar código</div>
+            <div class="ph-go">Enviar a caja</div>
+          </div>
+        </div>
+      </article></div>
+      <div class="slot-wrap"><article class="b-card" style="--i:2">
+        <div class="b-txt">
+          <p class="b-kind">IA aplicada · retail</p>
+          <h3>Un equipo de marketing que trabaja con agentes</h3>
+          <p>Herramientas que sacan el trabajo repetitivo del día a día de un retail con locales y e-commerce.</p>
+          <ul class="b-list">
+            <li><b>Uruvision</b> mejora las fotos de producto y las sube a la web.</li>
+            <li><b>LIA</b> es la asistente virtual que atiende a los clientes.</li>
+            <li><b>Carteles</b> se generan solos para los locales.</li>
+            <li><b>Publicación</b> por bloques en el marketplace y posteo automático en redes.</li>
+            <li><b>Reportes</b> semanales que se arman solos.</li>
+          </ul>
+        </div>
+        <div class="b-art flow" aria-hidden="true">
+          <div class="f-node">Foto de producto</div><i></i>
+          <div class="f-node hot">IA mejora y recorta</div><i></i>
+          <div class="f-split"><div class="f-node">Web</div><div class="f-node">Marketplace</div><div class="f-node">Redes</div></div>
+        </div>
+      </article></div>
+      <div class="slot-wrap"><article class="b-card light" style="--i:3">
+        <div class="b-txt">
+          <p class="b-kind">Experimentos</p>
+          <h3>Mi cara en 3D y esta misma web</h3>
+          <p>Un avatar 3D hecho a partir de fotos, animado con los gestos de un video mío. Y midmut.com, con su panel propio para subir piezas, ordenar series y publicar sin tocar código.</p>
+          <ul class="b-tags"><li>3D generado</li><li>Captura de gestos</li><li>Panel a medida</li></ul>
+        </div>
+        <div class="b-art head" aria-hidden="true">
+          <svg viewBox="0 0 200 220"><g fill="none" stroke="currentColor" stroke-width="1.2">
+            <ellipse cx="100" cy="100" rx="62" ry="80"/><ellipse cx="100" cy="100" rx="40" ry="80"/><ellipse cx="100" cy="100" rx="16" ry="80"/>
+            <ellipse cx="100" cy="100" rx="62" ry="54"/><ellipse cx="100" cy="100" rx="62" ry="26"/><path d="M38 100h124"/>
+            <circle cx="78" cy="92" r="6"/><circle cx="122" cy="92" r="6"/><path d="M84 138q16 10 32 0"/></g>
+            <g fill="var(--hot)"><circle cx="78" cy="92" r="2.5"/><circle cx="122" cy="92" r="2.5"/><circle cx="100" cy="116" r="2.5"/><circle cx="84" cy="138" r="2.5"/><circle cx="116" cy="138" r="2.5"/></g></svg>
+        </div>
+      </article></div>
+    </div>
+  </section>
+
   <section class="rec" id="recorrido">
     <div class="wrap">
       <figure class="photo"><img src="sobremifoto.jpeg" alt="Santiago Mut, de brazos cruzados, con gorra y remera negra" loading="lazy"/></figure>
@@ -91,7 +170,7 @@
 
   <section class="contact" id="contacto">
     <h2 class="disp">¿Hacemos algo<br><em>que nadie pidió</em>?</h2>
-    <p>Proyectos de dirección creativa, imagen generada con IA y equipos que quieren trabajar con ella.</p>
+    <p>Dirección creativa, imagen generada con IA, apps y herramientas a medida, y equipos que quieren trabajar con ella.</p>
     <div class="cta">
       <a class="pill" href="https://www.linkedin.com/in/santiagomut/" target="_blank" rel="noopener">Escribime por LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <a class="ghost" href="mailto:mut.santiago@gmail.com">mut.santiago@gmail.com</a>
@@ -222,6 +301,20 @@
       spans.forEach((s, i) => s.classList.toggle('on', i < n));
     }
     addEventListener('scroll', lit, { passive: true }); lit();
+
+    // ── Builds: palabra que rota y tarjetas que se apilan al bajar ──
+    const WORDS = ['apps', 'juegos', 'herramientas', 'agentes'], slotWord = $('slotWord');
+    if (!reduceMotion) { let wi = 0; setInterval(() => { slotWord.classList.add('out'); setTimeout(() => { wi = (wi + 1) % WORDS.length; slotWord.textContent = WORDS[wi]; slotWord.classList.remove('out'); }, 280); }, 2200); }
+    const stackEl = $('stack'), bCards = [...stackEl.querySelectorAll('.b-card')];
+    function stackUpdate() {
+      if (reduceMotion || innerWidth < 820) { bCards.forEach(c => c.style.transform = ''); return; }
+      const r = stackEl.getBoundingClientRect(), n = bCards.length;
+      const pr = clamp(-r.top / Math.max(1, r.height - innerHeight), 0, 1);
+      bCards.forEach((c, i) => { const tg = 1 - (n - 1 - i) * .035, t = clamp((pr - i / n) / (1 - i / n), 0, 1); c.style.transform = `scale(${(1 + (tg - 1) * t).toFixed(4)})`; });
+    }
+    let stTick = false;
+    addEventListener('scroll', () => { if (!stTick) { stTick = true; requestAnimationFrame(() => { stTick = false; stackUpdate(); }); } }, { passive: true });
+    addEventListener('resize', stackUpdate); stackUpdate();
 
     // ── Cifras de la colección, calculadas del panel ──
     const toolCount = {}; items.forEach(p => { if (p.tool) toolCount[p.tool] = (toolCount[p.tool] || 0) + 1; });
